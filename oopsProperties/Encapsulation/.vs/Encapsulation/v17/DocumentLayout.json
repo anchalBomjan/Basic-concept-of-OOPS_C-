@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\services\\ibankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\services\\ibankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\services\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\services\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\data\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\data\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\ui\\consoleui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\ui\\consoleui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\data\\idatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\data\\idatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\encapsulation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\encapsulation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\models\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\models\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|c:\\users\\ancha\\desktop\\basic concept of  oops\\oopsproperties\\encapsulation\\encapsulation\\models\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FBA950-5F99-45A7-BE88-1B826CAA2DBE}|Encapsulation\\Encapsulation.csproj|solutionrelative:encapsulation\\models\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataStore.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Data\\DataStore.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\Data\\DataStore.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Data\\DataStore.cs",
+              "RelativeToolTip": "Encapsulation\\Data\\DataStore.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:13:01.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IDataStore.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Data\\IDataStore.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\Data\\IDataStore.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Data\\IDataStore.cs",
+              "RelativeToolTip": "Encapsulation\\Data\\IDataStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:12:11.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConsoleUI.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\UI\\ConsoleUI.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\UI\\ConsoleUI.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\UI\\ConsoleUI.cs",
+              "RelativeToolTip": "Encapsulation\\UI\\ConsoleUI.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAywBMBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:09:58.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankService.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Services\\BankService.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\Services\\BankService.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Services\\BankService.cs",
+              "RelativeToolTip": "Encapsulation\\Services\\BankService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA4wBkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:05:48.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IBankService.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Services\\IBankService.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\Services\\IBankService.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Services\\IBankService.cs",
+              "RelativeToolTip": "Encapsulation\\Services\\IBankService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwCcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:04:12.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Bank.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Models\\Bank.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\Models\\Bank.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Models\\Bank.cs",
+              "RelativeToolTip": "Encapsulation\\Models\\Bank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:02:08.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Models\\Customer.cs",
+              "RelativeToolTip": "Encapsulation\\Models\\Customer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:01:08.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Program.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\Program.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Program.cs",
+              "RelativeToolTip": "Encapsulation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:40:06.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Models\\Transaction.cs",
+              "RelativeToolTip": "Encapsulation\\Models\\Transaction.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:59:23.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Models\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Encapsulation\\Models\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Models\\BankAccount.cs",
+              "RelativeToolTip": "Encapsulation\\Models\\BankAccount.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAAwN8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:55:06.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Encapsulation",
+              "DocumentMoniker": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Encapsulation.csproj",
+              "RelativeDocumentMoniker": "Encapsulation\\Encapsulation.csproj",
+              "ToolTip": "C:\\Users\\ancha\\Desktop\\Basic concept of  oops\\oopsProperties\\Encapsulation\\Encapsulation\\Encapsulation.csproj",
+              "RelativeToolTip": "Encapsulation\\Encapsulation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-13T16:54:11.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
